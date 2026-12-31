@@ -1,7 +1,7 @@
 {
-  "reported": "2026-12-14T12:50:32Z",
+  "reported": "2026-12-31T00:37:19Z",
   "minecraft": "26.3",
-  "server": "Paper 26.3-277-1f0289c (MC: 26.3)",
+  "server": "Weft 26.3-DEV-19c4f03 (MC: 26.3)",
   "plugins": [
     {"name": "ArmorPoser", "version": "3.0.0", "enabled": true},
     {"name": "CustomDiscs", "version": "6.0.4", "enabled": true},
